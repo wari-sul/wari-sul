@@ -20,7 +20,7 @@ And yes, I'm an audiophile. That means the homelab has a sibling: a listening co
 <summary><img src="assets/badge-03.svg?v=3" alt="03/WORK - Director of SaaS Dept. at Orpheus" height="28" align="center"></summary>
 <br>
 
-I'm the Director of the SaaS Dept at [Orpheus](https://orpheusit.com/), where our team builds SaaS products for clients. Most of my job is keeping two things honest: the product has to fit the way a client actually works, and the AI has to earn its keep. A chatbot that answers a question isn't agentic. I make sure what we ship actually does the thing, not just talks about doing it.
+I'm the Director of the SaaS Dept at [Orpheus](https://orpheuslimited.com/), where our team builds SaaS products for clients. Most of my job is keeping two things honest: the product has to fit the way a client actually works, and the AI has to earn its keep. A chatbot that answers a question isn't agentic. I make sure what we ship actually does the thing, not just talks about doing it.
 </details>
 
 <details open>

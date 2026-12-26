@@ -22,7 +22,7 @@ And yes, I'm an audiophile. That means the homelab has a sibling: a listening co
 
 I'm the Chief Vision Officer at [Orpheus](https://orpheuslimited.com/), where we build our own SaaS products alongside all kinds of software for clients. The title suggests a lot of staring at the horizon. In practice it's architecture, products, and engineering: I draw the blueprints, then get my hands dirty building from them. New tech lands on my bench first, and whatever earns its place goes into a workflow I've already streamlined and still can't leave alone.
 
-The world has enough software agencies. I want Orpheus to hold its own next to the giants, so I train our people to that bar and stay stubborn about security, smooth UX, a proper dev flow, and backups that exist before anyone needs them. I also lead teams, hand out feedback nobody asked for, and sit down with the CEO and COO to argue about what our products should become next. Officially, that's vision. Unofficially, my nose is in everyone's business.
+The world has enough software agencies. I want Orpheus to be the one that makes the giants a little nervous. So I train our people myself, and I'm hard to please: security isn't optional, the UX has to feel smooth, nothing skips the dev flow, and backups exist before anyone needs them. I also lead teams, hand out feedback nobody asked for, and sit down with the CEO and COO to argue about what our products should become next. Officially, that's vision. Unofficially, my nose is in everyone's business.
 </details>
 
 <details open>

@@ -17,10 +17,12 @@ And yes, I'm an audiophile. That means the homelab has a sibling: a listening co
 </details>
 
 <details open>
-<summary><img src="assets/badge-03.svg?v=3" alt="03/WORK - Director of SaaS Dept. at Orpheus" height="28" align="center"></summary>
+<summary><img src="assets/badge-03.svg?v=5" alt="03/WORK - Chief Vision Officer at Orpheus" height="28" align="center"></summary>
 <br>
 
-I'm the Director of the SaaS Dept at [Orpheus](https://orpheuslimited.com/), where our team builds SaaS products for clients. Most of my job is keeping two things honest: the product has to fit the way a client actually works, and the AI has to earn its keep. A chatbot that answers a question isn't agentic. I make sure what we ship actually does the thing, not just talks about doing it.
+I'm the Chief Vision Officer at [Orpheus](https://orpheuslimited.com/), where we build our own SaaS products alongside all kinds of software for clients. The title suggests a lot of staring at the horizon. In practice it's architecture, products, and engineering: I draw the blueprints, then get my hands dirty building from them. New tech lands on my bench first, and whatever earns its place goes into a workflow I've already streamlined and still can't leave alone.
+
+The world has enough software agencies. I want Orpheus to hold its own next to the giants, so I train our people to that bar and stay stubborn about security, smooth UX, a proper dev flow, and backups that exist before anyone needs them. I also lead teams, hand out feedback nobody asked for, and sit down with the CEO and COO to argue about what our products should become next. Officially, that's vision. Unofficially, my nose is in everyone's business.
 </details>
 
 <details open>

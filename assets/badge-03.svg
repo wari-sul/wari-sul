@@ -29,9 +29,9 @@
   <g clip-path="url(#tickClip)">
     <g>
       <animateTransform attributeName="transform" type="translate" from="0 0" to="-265 0" dur="11.0s" repeatCount="indefinite"/>
-      <text class="mono tick" x="128" y="18" textLength="265" lengthAdjust="spacing">Director of SaaS Dept. at Orpheus <tspan class="sep">&#183;</tspan> </text>
-      <text class="mono tick" x="393" y="18" textLength="265" lengthAdjust="spacing">Director of SaaS Dept. at Orpheus <tspan class="sep">&#183;</tspan> </text>
-      <text class="mono tick" x="658" y="18" textLength="265" lengthAdjust="spacing">Director of SaaS Dept. at Orpheus <tspan class="sep">&#183;</tspan> </text>
+      <text class="mono tick" x="128" y="18" textLength="265" lengthAdjust="spacing">Chief Vision Officer at Orpheus <tspan class="sep">&#183;</tspan> </text>
+      <text class="mono tick" x="393" y="18" textLength="265" lengthAdjust="spacing">Chief Vision Officer at Orpheus <tspan class="sep">&#183;</tspan> </text>
+      <text class="mono tick" x="658" y="18" textLength="265" lengthAdjust="spacing">Chief Vision Officer at Orpheus <tspan class="sep">&#183;</tspan> </text>
     </g>
   </g>
 </svg>
